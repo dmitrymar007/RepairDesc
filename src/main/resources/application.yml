@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: RepairDesk
+  jackson:
+    datatype:
+      enum:
+        fail-on-numbers-for-enums: true
+    deserialization:
+      accept-float-as-int: false
+
+repair:
+  sla:
+    normal: 48h
+    urgent: 8h
+  demo:
+    enabled: true
+  export:
+    directory: reports
