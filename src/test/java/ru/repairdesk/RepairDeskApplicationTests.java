@@ -19,7 +19,8 @@ import static org.junit.jupiter.api.Assertions.*;
 
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT, properties = {
         "repair.sla.urgent=4h",
-        "repair.export.directory=target/test-reports"
+        "repair.export.directory=target/test-reports",
+        "server.tomcat.accesslog.directory=${user.dir}/target/test-logs"
 })
 class RepairDeskApplicationTests {
     @LocalServerPort

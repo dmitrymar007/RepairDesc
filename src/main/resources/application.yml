@@ -8,6 +8,17 @@ spring:
     deserialization:
       accept-float-as-int: false
 
+server:
+  tomcat:
+    accesslog:
+      enabled: true
+      directory: "${user.dir}/logs"
+      prefix: requests
+      suffix: .log
+      rotate: false
+      buffered: false
+      pattern: '%{yyyy-MM-dd HH:mm:ss.SSS Z}t | %a | %m | http://%{Host}i%U'
+
 repair:
   sla:
     normal: 48h
